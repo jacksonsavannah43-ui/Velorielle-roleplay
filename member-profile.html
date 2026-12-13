@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Profile | Velorielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Velorielle</h1>
+    <p>A World of Stories and Imagination</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="forums.html">Forums</a>
+    <a href="character.html">Characters</a>
+    <a href="roleplay.html">Roleplay</a>
+    <a href="members.html">Members</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main>
+
+    <section class="welcome">
+        <h2 id="memberUsername">Member Profile</h2>
+        <p style="color: #D4AF65;">━━━━━━ ✦ ━━━━━━</p>
+    </section>
+
+    <section class="home-card">
+
+        <img
+            id="memberProfilePicture"
+            alt="Member Profile Picture"
+            style="
+                display: none;
+                width: 150px;
+                height: 150px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 3px solid #D4AF65;
+                margin: 0 auto 20px;
+            "
+        >
+
+        <h3>Member Information</h3>
+
+        <p id="memberJoinDate"></p>
+        <p id="memberStatus"></p>
+        <p id="memberDescription"></p>
+
+        <button
+            id="editProfileButton"
+            type="button"
+            onclick="window.location.href='edit-member-profile.html'"
+        >
+            Edit My Profile
+        </button>
+
+    </section>
+
+    <!-- FOLLOW SYSTEM -->
+
+    <section class="home-card">
+
+    <h3>✧ Member Connections ✧</h3>
+
+    <p>
+        Followers:
+        <span id="followerCount">0</span>
+    </p>
+
+    <button id="followMemberButton" type="button">
+        Follow Member
+    </button>
+
+    <p id="followMessage"></p>
+
+    <hr>
+
+    <button id="blockMemberButton" type="button">
+        Block Member
+    </button>
+
+    <p id="blockMessage"></p>
+<hr>
+
+<a href="blocked-members.html">
+    View My Blocked Members
+</a>
+</section>
+    <!-- FAVORITE CHARACTER -->
+
+    <section class="home-card">
+
+        <h3>✧ Favorite Character ✧</h3>
+
+        <div id="favoriteCharacterDisplay">
+            <p>This member has not selected a favorite character yet.</p>
+        </div>
+
+    </section>
+
+    <!-- MEMBER CHARACTERS -->
+
+    <section class="home-card">
+
+        <h3>Characters</h3>
+
+        <div id="memberCharacters">
+            No characters found.
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Velorielle</p>
+</footer>
+
+<script src="member-profile.js"></script>
+
+</body>
+</html>

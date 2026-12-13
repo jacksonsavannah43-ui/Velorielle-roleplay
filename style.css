@@ -1,0 +1,409 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #100C16;
+    color: #E9E0D1;
+    font-family: Georgia, serif;
+}
+
+/* HEADER */
+
+header {
+    background-color: #1C1228;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 2px solid #C5A45B;
+}
+
+header h1 {
+    color: #C5A45B;
+    font-size: 42px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #E9E0D1;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #21152E;
+    padding: 18px;
+    text-align: center;
+    border-bottom: 1px solid #C5A45B;
+}
+
+nav a {
+    color: #E9E0D1;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #C5A45B;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #1C1228;
+    border: 1px solid #C5A45B;
+    min-height: 350px;
+}
+
+main h2 {
+    color: #C5A45B;
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #1C1228;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #C5A45B;
+    color: #C5A45B;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #C5A45B;
+}
+
+.welcome h2 {
+    color: #C5A45B;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.welcome p {
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* HOMEPAGE CARDS */
+
+.home-sections {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.home-card {
+    background-color: #291B38;
+    border: 1px solid #725A8A;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.home-card h3 {
+    color: #C5A45B;
+    margin-bottom: 15px;
+}
+
+.home-card p {
+    line-height: 1.6;
+}
+
+.home-card:hover {
+    border-color: #C5A45B;
+    transform: translateY(-4px);
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+    .home-sections {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CHARACTER AND ROLEPLAY CONTROLS */
+
+.character-controls {
+    background-color: #21152E;
+    border: 1px solid #C5A45B;
+    padding: 25px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.character-controls h3 {
+    color: #C5A45B;
+    margin-bottom: 15px;
+}
+
+.character-controls p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+
+.create-button {
+    background-color: #7546A6;
+    color: #FFFFFF;
+    border: 1px solid #C5A45B;
+    padding: 12px 25px;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-button:hover {
+    background-color: #C5A45B;
+    color: #100C16;
+}
+
+/* CHARACTER CREATION FORM */
+
+#characterForm {
+    background-color: #21152E;
+    border: 1px solid #C5A45B;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 700px;
+}
+
+#characterForm h3 {
+    color: #C5A45B;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+#characterForm label {
+    display: block;
+    color: #C5A45B;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+#characterForm input,
+#characterForm textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #100C16;
+    color: #E9E0D1;
+    border: 1px solid #725A8A;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+#characterForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#characterForm input:focus,
+#characterForm textarea:focus {
+    outline: none;
+    border-color: #C5A45B;
+}
+
+#characterForm button {
+    margin-top: 25px;
+}
+/* CHARACTER PROFILE DESIGN */
+
+.character-profile {
+    background: #241337;
+    border: 2px solid #D4AF65;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 850px;
+    color: #F1EAF7;
+}
+
+.character-profile h1 {
+    color: #D4AF65;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.character-profile h3 {
+    color: #D4AF65;
+    border-bottom: 1px solid #7546A6;
+    padding-bottom: 8px;
+    margin-top: 25px;
+}
+
+.character-profile p {
+    line-height: 1.7;
+    color: #F1EAF7;
+}
+.character-profile h3 {
+    margin-top: 35px;
+    padding-bottom: 10px;
+}
+
+.character-profile p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+/* BACK TO ARCHIVES BUTTON */
+
+.back-button {
+    display: inline-block;
+    color: #D4AF65;
+    background: #241337;
+    border: 1px solid #D4AF65;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #7546A6;
+    color: #FFFFFF;
+}
+.message-box {
+    background: #241337;
+    border: 1px solid #D4AF65;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 12px 0;
+}
+
+.message-box strong {
+    color: #D4AF65;
+}
+
+.message-box p {
+    color: #F1EAF7;
+    margin: 10px 0;
+}
+
+.message-box small {
+    color: #B9A9C9;
+    font-size: 12px;
+}
+.back-button {
+    display: inline-block;
+    color: #D4AF65;
+    text-decoration: none;
+    padding: 10px 16px;
+    border: 1px solid #D4AF65;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.back-button:hover {
+    background: #D4AF65;
+    color: #241337;
+}
+.conversation-preview {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #241337;
+    color: #F1EAF7;
+    border: 1px solid #D4AF65;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.conversation-preview strong {
+    color: #D4AF65;
+    font-size: 16px;
+}
+
+.conversation-preview p {
+    color: #C8BBD5;
+    margin-bottom: 0;
+}
+
+.conversation-preview:hover {
+    background: #39204F;
+}
+
+/* Forum Discussion Form */
+
+#discussionForm {
+    background: #241337;
+    border: 1px solid #D4AF65;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+#discussionForm h3 {
+    color: #D4AF65;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#discussionForm label {
+    display: block;
+    color: #F1EAF7;
+    margin: 15px 0 6px;
+}
+
+#discussionForm input,
+#discussionForm select,
+#discussionForm textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: #F1EAF7;
+    color: #241337;
+    border: 1px solid #D4AF65;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#discussionForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#discussionForm button {
+    margin: 8px 5px 0 0;
+}
+.notification-tab {
+    position: relative;
+}
+
+#notificationCount {
+    display: inline-block;
+    background-color: #D4AF65;
+    color: #241337;
+    font-size: 11px;
+    font-weight: bold;
+    min-width: 18px;
+    padding: 3px 5px;
+    border-radius: 50%;
+    text-align: center;
+    margin-left: 4px;
+}

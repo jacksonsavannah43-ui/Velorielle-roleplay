@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Profile | Velorielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Velorielle</h1>
+    <p>A World of Stories and Imagination</p>
+</header>
+
+<nav>
+    <a href="character.html" class="back-button">
+        ← Back to Character Archives
+    </a>
+    <a href="index.html">Home</a>
+    <a href="forums.html">Forums</a>
+    <a href="character.html">Characters</a>
+    <a href="roleplay.html">Roleplay</a>
+    <a href="members.html">Members</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main>
+
+    <section class="welcome">
+
+        <a href="edit-character.html" class="back-button">
+            ✎ Edit Character
+        </a>
+
+        <img
+            id="characterProfilePicture"
+            alt="Character Portrait"
+            style="
+                display: none;
+                width: 180px;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 3px solid #D4AF65;
+                margin: 20px auto;
+            "
+        >
+
+        <h2 id="characterName">Character Profile</h2>
+
+        <p style="text-align: center; color: #D4AF65;">
+            ━━━━━━━ ✦ ━━━━━━━
+        </p>
+
+        <p id="characterAlias"></p>
+
+    </section>
+
+    <section class="home-card">
+        <h3>Basic Information</h3>
+        <p id="species"></p>
+        <p id="age"></p>
+        <p id="pronouns"></p>
+        <p id="occupation"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>Appearance</h3>
+        <p id="appearance"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>Personality</h3>
+        <p id="personality"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>Abilities & Powers</h3>
+        <p id="abilities"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>History</h3>
+        <p id="history"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>Relationships</h3>
+        <p id="relationships"></p>
+    </section>
+
+    <section class="home-card">
+        <h3>Trivia</h3>
+        <p id="trivia"></p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Velorielle</p>
+</footer>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    console.log("PROFILE PAGE SCRIPT WORKS!");
+
+    const savedCharacter = localStorage.getItem(
+        "selectedCharacter"
+    );
+
+    if (!savedCharacter) {
+
+        document.getElementById("characterName").textContent =
+            "No Character Selected";
+
+        return;
+    }
+
+    const character = JSON.parse(savedCharacter);
+
+    // CHARACTER PORTRAIT
+
+    const portrait = document.getElementById(
+        "characterProfilePicture"
+    );
+
+    if (character.profilePicture) {
+
+        try {
+
+            const imageParts = character.profilePicture.split(",");
+
+            const imageType = imageParts[0].match(
+                /data:(.*);base64/
+            )[1];
+
+            const binaryData = atob(imageParts[1]);
+
+            const bytes = new Uint8Array(binaryData.length);
+
+            for (let i = 0; i < binaryData.length; i++) {
+                bytes[i] = binaryData.charCodeAt(i);
+            }
+
+            const imageBlob = new Blob(
+                [bytes],
+                { type: imageType }
+            );
+
+            const imageURL = URL.createObjectURL(imageBlob);
+
+            portrait.onload = function () {
+                portrait.style.display = "block";
+            };
+
+            portrait.onerror = function () {
+                portrait.style.display = "none";
+            };
+
+            portrait.src = imageURL;
+
+        } catch (error) {
+
+            console.error("Portrait loading failed:", error);
+
+        }
+
+    }
+
+    // CHARACTER INFORMATION
+
+    const fields = {
+
+        characterName: character.name || "Unnamed Character",
+
+        characterAlias: "Aliases: " +
+            (character.alias || "None"),
+
+        species: "Species: " +
+            (character.species || "Not provided"),
+
+        age: "Age: " +
+            (character.age || "Not provided"),
+
+        pronouns: "Pronouns: " +
+            (character.pronouns || "Not provided"),
+
+        occupation: "Occupation: " +
+            (character.occupation || "Not provided"),
+
+        appearance: character.appearance || "Not provided",
+
+        personality: character.personality || "Not provided",
+
+        abilities: character.abilities || "Not provided",
+
+        history: character.history || "Not provided",
+
+        relationships: character.relationships || "Not provided",
+
+        trivia: character.trivia || "Not provided"
+
+    };
+
+    for (const id in fields) {
+
+        const element = document.getElementById(id);
+
+        if (element) {
+            element.textContent = fields[id];
+        }
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

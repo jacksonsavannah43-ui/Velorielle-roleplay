@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Messages | Velorielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Velorielle</h1>
+    <p>A World of Stories and Imagination</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="forums.html">Forums</a>
+    <a href="character.html">Characters</a>
+    <a href="roleplay.html">Roleplay</a>
+    <a href="members.html">Members</a>
+    <a href="messages.html">Messages</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<main>
+
+    <section class="welcome">
+        <h2>Private Messages</h2>
+        <p>Stay connected with your fellow storytellers.</p>
+        <p style="color: #D4AF65;">━━━━━━━ ✦ ━━━━━━━</p>
+    </section>
+
+    <section class="home-card">
+        <h3>Your Conversations</h3>
+
+        <div id="conversationList">
+            <p>No conversations yet.</p>
+        </div>
+
+        <h3>Start a New Conversation</h3>
+
+        <label for="messageRecipient">Recipient Username</label>
+        <input
+            type="text"
+            id="messageRecipient"
+            placeholder="Enter a member's username"
+        >
+
+        <button id="startConversation">Start Conversation</button>
+    </section>
+
+    <section class="home-card">
+        <h3>Send a Message</h3>
+
+        <label for="messageText">Your Message</label>
+        <textarea
+            id="messageText"
+            placeholder="Write your message here..."
+        ></textarea>
+
+        <button id="sendMessage">Send Message</button>
+
+<div class="message-window">
+    <h3>Conversation Messages</h3>
+    <div id="messageHistory">
+        <p>Select a conversation to view messages.</p>
+    </div>
+</div>        
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Velorielle</p>
+</footer>
+
+<script src="messages.js"></script>
+  <script src="notification-counter.js"></script>
+
+</body>
+</html>

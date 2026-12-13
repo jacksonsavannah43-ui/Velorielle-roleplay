@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Character | Velorielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Velorielle</h1>
+    <p>A World of Stories and Imagination</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="forums.html">Forums</a>
+    <a href="character.html">Characters</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main class="character-profile">
+
+    <h1>Edit Character</h1>
+
+    <form id="editCharacterForm">
+
+        <h3>Character Portrait</h3>
+
+        <div style="text-align: center; margin: 20px 0;">
+
+            <img
+                id="characterPicturePreview"
+                alt="Current character portrait"
+                style="
+                    display: none;
+                    width: 170px;
+                    height: 170px;
+                    object-fit: cover;
+                    border-radius: 50%;
+                    border: 3px solid #D4AF65;
+                    margin: 0 auto;
+                "
+            >
+
+        </div>
+
+        <label for="characterPicture">Change Character Picture</label>
+
+        <input
+            type="file"
+            id="characterPicture"
+            accept="image/png, image/jpeg, image/webp"
+        >
+
+        <p id="characterPictureMessage"></p>
+
+        <hr>
+
+        <label>Character Name</label>
+        <input type="text" id="name" required>
+
+        <label>Aliases</label>
+        <input type="text" id="alias">
+
+        <label>Species</label>
+        <input type="text" id="species">
+
+        <label>Age</label>
+        <input type="text" id="age">
+
+        <label>Pronouns</label>
+        <input type="text" id="pronouns">
+
+        <label>Occupation</label>
+        <input type="text" id="occupation">
+
+        <label>Appearance</label>
+        <textarea id="appearance"></textarea>
+
+        <label>Personality</label>
+        <textarea id="personality"></textarea>
+
+        <label>Abilities & Powers</label>
+        <textarea id="abilities"></textarea>
+
+        <label>History</label>
+        <textarea id="history"></textarea>
+
+        <label>Relationships</label>
+        <textarea id="relationships"></textarea>
+
+        <label>Trivia</label>
+        <textarea id="trivia"></textarea>
+
+        <button type="submit">Save Changes</button>
+
+        <a href="character.html">Cancel</a>
+
+    </form>
+
+</main>
+
+<script src="edit-character.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Roleplays | Velorielle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Velorielle</h1>
+    <p>A World of Stories and Imagination</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="forums.html">Forums</a>
+    <a href="character.html">Characters</a>
+    <a href="roleplay.html">Roleplay</a>
+    <a href="members.html">Members</a>
+    <a href="messages.html">Messages</a>
+    <a href="login.html">Login</a>
+</nav>
+
+<main>
+
+    <h2>✧ Private Roleplays ✧</h2>
+
+    <p>
+        Create private roleplay stories with other members
+        of Velorielle.
+    </p>
+
+    <div class="home-card">
+        <h3>✧ Your Roleplay Threads ✧</h3>
+
+        <div id="privateRoleplayList">
+            Loading roleplays...
+        </div>
+    </div>
+
+    <div class="home-card">
+
+        <h3>✧ Start a New Roleplay ✧</h3>
+
+        <button type="button" id="createRoleplayButton">
+            Create Roleplay
+        </button>
+
+        <form id="createRoleplayForm" style="display: none;">
+
+            <label for="roleplayTitle">Roleplay Title</label>
+            <input
+                type="text"
+                id="roleplayTitle"
+                placeholder="Enter a title"
+                required
+            >
+
+            <label for="roleplayPartner">
+                Invite Member (Username)
+            </label>
+            <input
+                type="text"
+                id="roleplayPartner"
+                placeholder="Enter their username"
+                required
+            >
+
+            <label for="roleplayOpening">
+                Opening Roleplay Post
+            </label>
+            <textarea
+                id="roleplayOpening"
+                placeholder="Write the beginning of your story..."
+                rows="6"
+                required
+            ></textarea>
+
+            <p id="roleplayFormMessage"></p>
+
+            <button type="submit">
+                Create Private Roleplay
+            </button>
+
+            <button type="button" id="cancelRoleplayButton">
+                Cancel
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 Velorielle</p>
+</footer>
+
+<script src="private-roleplay.js"></script>
+<script src="notification-counter.js"></script>
+</body>
+</html>
