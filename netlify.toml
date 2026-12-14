@@ -1,0 +1,4 @@
+# The site's HTML, CSS and JS files live at the repository root,
+# so publish the root directory instead of a non-existent "public" folder.
+[build]
+  publish = "."
